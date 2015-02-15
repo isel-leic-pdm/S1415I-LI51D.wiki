@@ -5,5 +5,5 @@
 * 14:00-15:30 - disponível, colocar número de grupo e de alunos
 * 15:30-17:00 - disponível, colocar número de grupo e de alunos
 * 17:15-18:45 - Grupo #6, Bruno Dantas e Calmenelias Pino Fleitas
-* 18:45-20:15 - disponível, colocar número de grupo e de alunos
+* 18:45-20:15 - Grupo #10
 
