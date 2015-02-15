@@ -1,6 +1,6 @@
 ## 4ª-feira, 18 de Fevereiro ##
 
-* 9:30-11:00 - disponível, colocar número de grupo e de alunos
+* 9:30-11:00 - grupo #4
 * 11:00-12:30 - grupo #17, 36903 - Tiago Martins;
 * 14:00-15:30 - grupo #14, 38210 - Marco Moreira
 * 15:30-17:00 - Grupo#2 , Pedro Lima - 33684 e Sílvia Ganhão - 35418
