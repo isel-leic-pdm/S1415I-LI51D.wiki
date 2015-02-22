@@ -3,7 +3,7 @@
 * 9:30-11:00 - grupo 8, nº39278, nº39320
 * 11:00-12:30 - disponível, colocar números do grupo e dos alunos
 * 17:00-18:30 - Grupo #15, nº31531, nº32770, nº35428
-* 18:30-20:00 - disponível, colocar números do grupo e dos alunos
+* 18:30-20:00 - Grupo #22, nº36871, nº36888
 * 20:00-21:30 - disponível, colocar números do grupo e dos alunos
 * 21:30-23:00 - disponível, colocar números do grupo e dos alunos
 
