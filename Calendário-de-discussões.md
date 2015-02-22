@@ -1,6 +1,6 @@
 ## 3ª-feira, 24 de Fevereiro ##
 
-* 9:30-11:00 - disponível, colocar números do grupo e dos alunos
+* 9:30-11:00 - grupo 8, nº39278, nº39320
 * 11:00-12:30 - disponível, colocar números do grupo e dos alunos
 * 17:00-18:30 - disponível, colocar números do grupo e dos alunos
 * 18:30-20:00 - disponível, colocar números do grupo e dos alunos
