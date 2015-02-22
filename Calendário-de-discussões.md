@@ -1,3 +1,12 @@
+## 3ª-feira, 24 de Fevereiro ##
+
+* 9:30-11:00 - disponível, colocar números do grupo e dos alunos
+* 11:00-12:30 - disponível, colocar números do grupo e dos alunos
+* 17:00-18:30 - disponível, colocar números do grupo e dos alunos
+* 18:30-20:00 - disponível, colocar números do grupo e dos alunos
+* 20:00-21:30 - disponível, colocar números do grupo e dos alunos
+* 21:30-23:00 - disponível, colocar números do grupo e dos alunos
+
 ## 4ª-feira, 18 de Fevereiro ##
 
 * 9:30-11:00 - grupo #4
