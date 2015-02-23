@@ -5,7 +5,7 @@
 * 17:00-18:30 - Grupo #15, nº31531, nº32770, nº35428
 * 18:30-20:00 - Grupo #22, nº36871, nº36888
 * 20:00-21:30 - Grupo #7, n°39119
-* 21:30-23:00 - disponível, colocar números do grupo e dos alunos
+* 21:30-23:00 - Grupo #19, Carlos Serra - nº 36907 e Nuno Boa-Alma- nº 36873
 
 ## 4ª-feira, 18 de Fevereiro ##
 
