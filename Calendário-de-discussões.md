@@ -1,11 +1,11 @@
 ## 3ª-feira, 24 de Fevereiro ##
 
 * 9:30-11:00 - grupo 8, nº39278, nº39320
-* 11:00-12:30 - grupo 7, Nº35383
-* 17:00-18:30 - Grupo #15, nº31531, nº32770, nº35428
-* 18:30-20:00 - Grupo #22, nº36871, nº36888
-* 20:00-21:30 - Grupo #7, n°39119
-* 21:30-23:00 - Grupo #19, Carlos Serra - nº 36907 e Nuno Boa-Alma- nº 36873
+* 11:00-12:30 - grupo 17, Nº35383
+* 17:00-18:30 - Grupo 15, nº31531, nº32770, nº35428
+* 18:30-20:00 - Grupo 22, nº36871, nº36888
+* 20:00-21:30 - Grupo 7, n°39119
+* 21:30-23:00 - Grupo 19, Carlos Serra - nº 36907 e Nuno Boa-Alma- nº 36873
 
 ## 4ª-feira, 18 de Fevereiro ##
 
