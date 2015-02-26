@@ -1,7 +1,7 @@
 ## 6ª-feira, 27 de Fevereiro ##
 
 * 18:00-19:00 - Grupo nº11,Nº33733 David Marques Rito
-* 19:00-20:00 - disponível, colocar números de grupo e dos alunos
+* 19:00-20:00 - Grupo 18, n°33131 Igor Cruz
 
 ## 3ª-feira, 24 de Fevereiro ##
 
