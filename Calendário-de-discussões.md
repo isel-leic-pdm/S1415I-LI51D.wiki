@@ -1,3 +1,8 @@
+## 6ª-feira, 27 de Fevereiro ##
+
+* 18:00-19:00 - disponível, colocar números de grupo e dos alunos
+* 19:00-20:00 - disponível, colocar números de grupo e dos alunos
+
 ## 3ª-feira, 24 de Fevereiro ##
 
 * 9:30-11:00 - grupo 8, nº39278, nº39320
